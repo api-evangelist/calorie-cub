@@ -1,0 +1,29 @@
+aid: calorie-cub
+name: Calorie Cub
+description: 'Calorie Cub is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/calorie-cub/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-04'
+modified: '2026-12-04'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://caloriecub.com/
+- type: Documentation
+  url: https://caloriecub.com/calorie-tracker-mcp-server
+x-submission-notes: 'Calorie Cub is a remote MCP server and API for AI calorie logging (20 tools: food
+  search, meal logging, diary, goals, weight). MCP URL: https://mcp.caloriecub.com/mcp (Streamable HTTP,
+  OAuth 2.1 + PKE or personal API key). Auth docs: https://caloriecub.com/auth.md. llms.txt: https://caloriecub.com/l'
+x-submission-probe: 'docs 200; nx 404; root 200; '
