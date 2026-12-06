@@ -113,18 +113,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.3** — thin · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 30.3** — thin · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 7.9 |
+| Discoverability | 48.3 |
+| Contract quality | 6.7 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 32.6 |
-| Access clarity | 27.7 |
+| Access clarity | 34.2 |
 
-**Agent readiness 28.7** — agent-ready
+**Agent readiness 27.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -140,7 +140,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -150,12 +150,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.0** — Health
+**Regulatory alignment 18.4** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/calorie-cub/](https://apis.io/providers/calorie-cub/).
 
