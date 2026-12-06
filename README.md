@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Calorie Cub provides a remote MCP server and API enabling AI agents to log and manage personal food diaries. It offers tools for food search, meal logging, diary access, goal tracking, and weight management. Users can integrate with Claude, ChatGPT, Gemini, and other agents, authenticating via OAuth 2.1 with personal API keys. The service includes a verified food catalog, detailed nutrition data, and supports both free and pro usage tiers.
+Calorie Cub provides an AI‑driven calorie tracking service that lets users log meals, set goals, and manage weight through chat assistants like Claude, ChatGPT, and other MCP‑compatible clients. The platform offers a verified food catalog, diary, and personal API keys or OAuth 2.1 + PKCE authentication. It includes free and paid plans, privacy‑focused data handling, and extensive documentation for developers.
 
-**Areas:** calorie tracking · AI assistants · nutrition · API · MCP server
+**Areas:** Company · AI · Nutrition · Health · MCP
 
 ## Calorie Cub on APIs.io
 
 Everything profiled for Calorie Cub is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/calorie-cub/](https://apis.io/providers/calorie-cub/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Calorie Cub API](https://apis.io/apis/calorie-cub/calorie-cub-api/) — Calorie Cub API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
@@ -98,10 +94,11 @@ Spectral rulesets for the provider's contracts.
 
 - [Calorie Cub API Rules](https://apis.io/rules/calorie-cub/calorie-cub-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Calorie Cub Authentication](https://apis.io/security/calorie-cub/calorie-cub-authentication/)
 - [Calorie Cub Domain Security](https://apis.io/security/calorie-cub/calorie-cub-domain-security/)
 
 ## Where to find this API
@@ -110,31 +107,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://caloriecub.com/)
 - [Documentation](https://caloriecub.com/calorie-tracker-mcp-server)
-- [Getting started](https://caloriecub.com/calorie-tracker-mcp-server#getting-started)
-- [API reference](https://caloriecub.com/api/)
-- [Sign up](https://caloriecub.com/sign-in)
 - [Support](https://caloriecub.com/support)
 - [Terms of service](https://caloriecub.com/terms)
 - [Privacy policy](https://caloriecub.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 43.2** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 30.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
-| Contract quality | 53.0 |
+| Discoverability | 65.0 |
+| Contract quality | 7.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 33.3 |
+| Developer ergonomics | 32.6 |
 | Access clarity | 27.7 |
 
-**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+**Agent readiness 28.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -144,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | signal |
 | Agent Card | — |
@@ -154,14 +148,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — AI & Biometrics
+**Regulatory alignment 14.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/calorie-cub/](https://apis.io/providers/calorie-cub/).
 
